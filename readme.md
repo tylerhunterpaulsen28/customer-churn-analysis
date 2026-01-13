@@ -29,8 +29,9 @@ Telco Customer Churn csv
    align pricing to match the perceived value
 
 ## Tools 
--SQL
--SQLiteStudio
+- SQL
+- SQLiteStudio
+
 
 
 
