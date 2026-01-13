@@ -28,8 +28,9 @@ Telco Customer Churn csv
 3. For consumers in a higher monthly cost bracket more value needs to be added to retain this segment or
    align pricing to match the perceived value
 
-#Tools 
+##Tools 
 -SQL
 -SQLiteStudio
+
 
 
